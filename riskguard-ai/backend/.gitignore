@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+riskguard.db
+app/model.joblib
+.venv/
+venv/

@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 15% 0%, rgba(76, 141, 255, 0.06), transparent 45%),
+    radial-gradient(circle at 90% 10%, rgba(255, 92, 92, 0.05), transparent 40%),
+    #0b0e13;
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(76, 141, 255, 0.35);
+}
+
+/* subtle scrollbar to match console aesthetic */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #232b38;
+  border-radius: 999px;
+}
+
+:focus-visible {
+  outline: 2px solid #4c8dff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
